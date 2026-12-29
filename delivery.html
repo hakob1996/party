@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delivery, pickup and setup | Fenwick &amp; Fizz</title>
+<meta name="description" content="Where we deliver, what it costs, what we set up, and how deposits and cancelling work. A made-up shop for testing: not a real business.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<p class="madeup">A made-up shop for testing. Nothing here is real: nothing is rented, sold, cooked or delivered.</p>
+<header class="top">
+  <div class="bar">
+    <a class="logo" href="index.html">Fenwick <span>&amp;</span> Fizz</a>
+    <nav aria-label="Main">
+      <a href="rentals.html">Rentals</a>
+      <a href="supplies.html">Supplies</a>
+      <a href="catering.html">Catering</a>
+      <a href="packages.html">Packages</a>
+      <a href="delivery.html" aria-current="page">Delivery</a>
+      <a href="questions.html">Questions</a>
+    </nav>
+    <form class="find" action="search.html" role="search">
+      <label class="hide" for="q">Search</label>
+      <input id="q" name="q" type="search" placeholder="Search chairs, balloons, tacos">
+      <button type="submit">Search</button>
+    </form>
+    <a class="cartlink" href="cart.html">Your party <span id="cart-count" aria-live="polite">0</span></a>
+  </div>
+  <div class="flags" aria-hidden="true"></div>
+</header>
+<main>
+<nav class="crumbs" aria-label="You are here"><a href="index.html">Home</a> / <span>Delivery</span></nav>
+<h1>Delivery, pickup and setup</h1>
+<section class="zip">
+  <h2>Do we deliver to you?</h2>
+  <form id="zip-form">
+    <label for="zip">Your ZIP code</label>
+    <div><input id="zip" name="zip" inputmode="numeric" maxlength="5" placeholder="91324" autocomplete="postal-code"><button class="btn" type="submit">Check</button></div>
+    <p id="zip-out" role="status" aria-live="polite"></p>
+  </form>
+</section>
+<table class="plain">
+  <caption>Rental delivery, there and back</caption>
+  <thead><tr><th scope="col">Area</th><th scope="col">ZIP codes</th><th scope="col">Price</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">San Fernando Valley</th><td>ZIP codes that start with 913, 914 or 916</td><td>$45</td></tr>
+    <tr><th scope="row">Los Angeles, Glendale, Burbank, Pasadena and Santa Clarita</th><td>ZIP codes that start with 900, 910, 911, 912, 915 or 917</td><td>$85</td></tr>
+    <tr><th scope="row">Anywhere else</th><td>Call us</td><td>Priced by the mile</td></tr>
+  </tbody>
+</table>
+<ul class="rules">
+  <li><b>Free delivery</b> in the San Fernando Valley on rental orders of $600 or more.</li>
+  <li><b>Smallest order we deliver:</b> $120 of rentals. Smaller orders are picked up at the showroom.</li>
+  <li><b>When:</b> the day before your party or that morning, in a two-hour window we give you two days ahead. We collect the day after. Trucks run every day, 7 AM to 9 PM.</li>
+  <li><b>Showroom pickup is free.</b> 410 Example Avenue, Northridge, CA 91324. Pick up the day before, return the day after.</li>
+  <li><b>Setup:</b> tents, dance floors, stages, bounce houses and the flower wall are always set up by us, in the price. Tables and chairs are set up for $4 a table and $1.50 a chair, or left stacked for you.</li>
+  <li><b>Deposit:</b> 25% holds your order. The rest is due 3 days before the party.</li>
+  <li><b>Cancelling:</b> 7 days or more before the party, the whole deposit comes back. After that it is kept as credit for a year.</li>
+  <li><b>Damage waiver:</b> 8% of the rental total covers accidental damage. It does not cover loss, theft or burns in linens.</li>
+  <li><b>Supplies:</b> shipped for $6.95, free on supply orders of $60 or more. Free with a rental delivery or showroom pickup.</li>
+  <li><b>Sales tax:</b> 9.5% is added to rentals, supplies and catering.</li>
+</ul>
+</main>
+<footer>
+  <div class="cols">
+    <div>
+      <strong>Showroom</strong>
+      <p>410 Example Avenue<br>Northridge, CA 91324</p>
+      <p>Monday to Saturday: 9 AM to 6 PM<br>Sunday: 10 AM to 4 PM</p>
+    </div>
+    <div>
+      <strong>Reach us</strong>
+      <p><a href="tel:+18185550143">(818) 555-0143</a><br><a href="mailto:hello@fenwickfizz.example">hello@fenwickfizz.example</a></p>
+      <p>Deliveries and pickups run every day, 7 AM to 9 PM</p>
+    </div>
+    <div>
+      <strong>Good to know</strong>
+      <p><a href="delivery.html">Delivery areas and prices</a><br><a href="questions.html">Questions and answers</a><br><a href="contact.html">Contact and directions</a></p>
+    </div>
+  </div>
+  <p class="small">Fenwick & Fizz is not a real business. Every item, price, menu and address on this website is made up.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="assets/data.js" defer></script>
+<script src="assets/party.js" defer></script>
+<!-- Zib, the AI helper. This one line is all a website adds, and it is here once for every page. -->
+<script src="https://heyzib.com/zib.js" data-site="z-27d87c29de31a1ab" async></script>
+<!-- Only for testing Zib: types questions to him when the address has ?zibtest=... -->
+<script src="tests/zib-talk.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taco bar catering | Fenwick &amp; Fizz</title>
+<meta name="description" content="The one everybody asks for. Two meats or a meat and a vegetable filling, built at the table. A made-up shop for testing: not a real business.">
+<link rel="icon" href="../assets/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<p class="madeup">A made-up shop for testing. Nothing here is real: nothing is rented, sold, cooked or delivered.</p>
+<header class="top">
+  <div class="bar">
+    <a class="logo" href="../index.html">Fenwick <span>&amp;</span> Fizz</a>
+    <nav aria-label="Main">
+      <a href="../rentals.html">Rentals</a>
+      <a href="../supplies.html">Supplies</a>
+      <a href="../catering.html" aria-current="page">Catering</a>
+      <a href="../packages.html">Packages</a>
+      <a href="../delivery.html">Delivery</a>
+      <a href="../questions.html">Questions</a>
+    </nav>
+    <form class="find" action="../search.html" role="search">
+      <label class="hide" for="q">Search</label>
+      <input id="q" name="q" type="search" placeholder="Search chairs, balloons, tacos">
+      <button type="submit">Search</button>
+    </form>
+    <a class="cartlink" href="../cart.html">Your party <span id="cart-count" aria-live="polite">0</span></a>
+  </div>
+  <div class="flags" aria-hidden="true"></div>
+</header>
+<main>
+<nav class="crumbs" aria-label="You are here"><a href="../index.html">Home</a> / <a href="../catering.html">Catering</a> / <span>Taco bar</span></nav>
+<article class="one">
+  <div class="pic big"><img src="../assets/pic/taco-bar.svg" alt="Taco bar" width="200" height="150" loading="lazy"></div>
+  <div>
+    <h1>Taco bar</h1>
+    <p class="price"><b>$16.50</b> a guest <span class="quiet">from 20 guests: $330 or more</span></p>
+    <p class="lead">The one everybody asks for. Two meats or a meat and a vegetable filling, built at the table.</p>
+    <div class="add">
+      <label>Guests <input type="number" min="20" max="500" value="30" inputmode="numeric" data-count="cater:taco-bar"></label>
+      <button type="button" class="btn" data-add="cater:taco-bar">Add to quote</button>
+    </div>
+    <h2>On the table</h2>
+    <ul class="has"><li>Choose two: carne asada, chicken al pastor, pork carnitas, grilled vegetable fajita</li><li>Corn and flour tortillas, three for each guest</li><li>Mexican rice and pinto beans</li><li>Three salsas, onions, cilantro, limes</li><li>Tortilla chips and guacamole</li></ul>
+    <h2>Diets and allergies</h2>
+    <p>The vegetable fajita, rice and beans are vegan. Corn tortillas are gluten-free.</p>
+    <p class="quiet">Comes with disposable plates, napkins, forks and serving spoons. Our kitchen uses nuts, wheat, milk, eggs, soy and sesame.</p>
+  </div>
+</article>
+<section>
+<table class="plain">
+  <caption>Add to any menu</caption>
+  <thead><tr><th scope="col">Extra</th><th scope="col">What it is</th><th scope="col">Price</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Lemonade and agua fresca station</th><td>Fresh lemonade and one agua fresca, with ice, cups and a dispenser.</td><td>$3.50 a guest</td></tr>
+    <tr><th scope="row">Coffee service</th><td>Regular and decaf, with milk, sugar and cups.</td><td>$3.25 a guest</td></tr>
+    <tr><th scope="row">Custom sheet cake</th><td>Serves 40. Vanilla, chocolate or half and half, with a message and one color.</td><td>$89.00 a cake</td></tr>
+    <tr><th scope="row">Cupcakes, one dozen</th><td>Vanilla, chocolate or red velvet, with buttercream in your color.</td><td>$32.00 a dozen</td></tr>
+    <tr><th scope="row">Server</th><td>Sets out the food, keeps it full and clears. One for every 30 guests at a buffet.</td><td>$38 an hour, 4 hours or more</td></tr>
+  </tbody>
+</table>
+</section>
+</main>
+<footer>
+  <div class="cols">
+    <div>
+      <strong>Showroom</strong>
+      <p>410 Example Avenue<br>Northridge, CA 91324</p>
+      <p>Monday to Saturday: 9 AM to 6 PM<br>Sunday: 10 AM to 4 PM</p>
+    </div>
+    <div>
+      <strong>Reach us</strong>
+      <p><a href="tel:+18185550143">(818) 555-0143</a><br><a href="mailto:hello@fenwickfizz.example">hello@fenwickfizz.example</a></p>
+      <p>Deliveries and pickups run every day, 7 AM to 9 PM</p>
+    </div>
+    <div>
+      <strong>Good to know</strong>
+      <p><a href="../delivery.html">Delivery areas and prices</a><br><a href="../questions.html">Questions and answers</a><br><a href="../contact.html">Contact and directions</a></p>
+    </div>
+  </div>
+  <p class="small">Fenwick & Fizz is not a real business. Every item, price, menu and address on this website is made up.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="../assets/data.js" defer></script>
+<script src="../assets/party.js" defer></script>
+<!-- Zib, the AI helper. This one line is all a website adds, and it is here once for every page. -->
+<script src="https://heyzib.com/zib.js" data-site="z-27d87c29de31a1ab" async></script>
+<!-- Only for testing Zib: types questions to him when the address has ?zibtest=... -->
+<script src="../tests/zib-talk.js" defer></script>
+</body>
+</html>
